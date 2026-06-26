@@ -1,0 +1,193 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-image: url("blue-5136251_1280.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+
+.weather-box{
+
+    width:380px;
+    padding:30px;
+
+   
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    text-align:center;
+
+    color:rgb(110, 118, 210);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+
+}
+
+
+
+h1{
+
+    margin-bottom:25px;
+
+}
+
+
+
+.search{
+
+    display:flex;
+    gap:10px;
+
+}
+
+
+
+input{
+
+    flex:1;
+
+    padding:12px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:20px;
+
+    font-size:15px;
+
+}
+
+
+
+button{
+
+    padding:12px 18px;
+
+    border:none;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    background:white;
+
+    color:#667eea;
+
+    font-weight:bold;
+
+}
+
+
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+#result{
+
+    margin-top:25px;
+
+}
+
+
+
+#icon{
+
+    width:90px;
+
+}
+
+
+
+#temp{
+
+    font-size:35px;
+
+    margin:10px;
+
+}
+
+
+
+#condition{
+
+    font-size:20px;
+
+}
+
+
+
+#details{
+
+    line-height:2;
+
+    margin-top:15px;
+
+}
+
+
+#loading{
+
+    margin-top:15px;
+
+    font-weight:bold;
+
+}
+i{
+    margin-right:8px;
+    font-size:18px;
+}
+.info{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:15px;
+
+margin-top:20px;
+
+}
+
+
+.box{
+
+background:rgba(255,255,255,0.25);
+
+padding:15px;
+
+border-radius:15px;
+
+}
+
+
+.box i{
+
+font-size:25px;
+
+}
+
+
+.box p{
+
+margin:8px 0;
+
+}
